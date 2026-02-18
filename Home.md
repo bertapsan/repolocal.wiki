@@ -1,11 +1,3 @@
-
-antiInjeccioSql.php
-
-Página
-1
-/
-1
-100 %
 <?php
 // Funció de filtrat universal
 function f($d) {
@@ -36,4 +28,3 @@ $stmt = $conn->prepare("INSERT INTO taula (nom, edat) VALUES (?, ?)");
 $stmt->bind_param("si", $_POST['nom'], fn($_POST['edat']));
 $stmt->execute();
 ?>
-Mostrando antiInjeccioSql.php.
